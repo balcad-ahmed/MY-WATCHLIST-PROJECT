@@ -1,0 +1,81 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "director": "Christopher Nolan",
+      "year": 2010,
+      "watched": false
+    },
+    {
+      "id": "2",
+      "title": "Black Panther",
+      "director": "Ryan Coogler",
+      "year": 2018,
+      "watched": true
+    },
+    {
+      "id": "3",
+      "title": "The Social Network",
+      "director": "David Fincher",
+      "year": 2010,
+      "watched": false
+    },
+    {
+      "id": "4",
+      "title": "Interstellar",
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "watched": true
+    },
+    {
+      "id": "5",
+      "title": "Avatar",
+      "director": "James Cameron",
+      "year": 2009,
+      "watched": false
+    },
+    {
+      "id": "6",
+      "title": "Get Out",
+      "director": "Jordan Peele",
+      "year": 2017,
+      "watched": true
+    },
+    {
+      "id": "7",
+      "title": "The Lion King",
+      "director": "Roger Allers",
+      "year": 1994,
+      "watched": true
+    },
+    {
+      "id": "8",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "director": "Peter Ramsey",
+      "year": 2018,
+      "watched": true
+    },
+    {
+      "id": "9",
+      "title": "The Matrix",
+      "director": "The Wachowskis",
+      "year": 1999,
+      "watched": true
+    },
+    {
+      "id": "10",
+      "title": "Jurassic Park",
+      "director": "Steven Spielberg",
+      "year": 1993,
+      "watched": false
+    },
+    {
+      "id": "1764097248932",
+      "title": "KARATE KID",
+      "director": "John G Avildsen",
+      "year": 2010,
+      "watched": false
+    }
+  ]
+}
