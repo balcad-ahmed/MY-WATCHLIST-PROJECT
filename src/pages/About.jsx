@@ -4,16 +4,30 @@ function About() {
       <h1>About My Watchlist</h1>
 
       <p>
-        My Watchlist is a simple React application that helps you keep track of
-        the movies you want to watch. It uses a clean interface, fast
-        navigation, and a json-server backend to save every movie you add.
+        My Watchlist is a modern, responsive web application designed to help
+        film lovers organize and track their movie-watching journey. You can
+        easily manage the movies you want to watch and update your list as you
+        go.
       </p>
 
-      <p>
-        The project focuses on smooth interactions, instant updates, and a
-        modern design. With tools like <code>useState</code>,{" "}
-        <code>useEffect</code>, and API requests, it demonstrates the core of
-        React development in a small, focused app.
+      <h2>Features</h2>
+      <ul>
+        <li>View your complete watchlist in one place</li>
+        <li>Add new movies instantly</li>
+        <li>Mark movies as watched or unwatched</li>
+        <li>Clean, intuitive, user-friendly interface</li>
+      </ul>
+
+      <h2>Technology Stack</h2>
+      <ul>
+        <li><strong>React</strong> for building UI components</li>
+        <li><strong>JSON Server</strong> for storing movie data</li>
+        <li><strong>Custom CSS</strong> for all styling and theming</li>
+      </ul>
+
+      <p className="closing-line">
+        Whether you're planning your next movie night or building your ultimate
+        watchlist, My Watchlist makes the experience simple and enjoyable.
       </p>
     </div>
   );
