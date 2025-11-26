@@ -12,7 +12,7 @@
       "title": "Black Panther",
       "director": "Ryan Coogler",
       "year": 2018,
-      "watched": true
+      "watched": false
     },
     {
       "id": "3",
@@ -75,6 +75,13 @@
       "title": "KARATE KID",
       "director": "John G Avildsen",
       "year": 2010,
+      "watched": false
+    },
+    {
+      "id": 1764175013798,
+      "title": "Avengers Infinity War",
+      "director": "Anthony Russo",
+      "year": 2018,
       "watched": false
     }
   ]

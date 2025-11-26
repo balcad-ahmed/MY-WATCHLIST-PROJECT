@@ -30,21 +30,30 @@ function AddMovieForm({ onAddMovie }) {
   return (
     <form className="add-form" onSubmit={handleSubmit}>
       <label>
-        Title:
-        <input value={title} onChange={(e) => setTitle(e.target.value)} />
+        Title
+        <input
+          value={title}
+          onChange={(e) => setTitle(e.target.value)}
+          placeholder="Movie title"
+        />
       </label>
 
       <label>
-        Director:
-        <input value={director} onChange={(e) => setDirector(e.target.value)} />
+        Director
+        <input
+          value={director}
+          onChange={(e) => setDirector(e.target.value)}
+          placeholder="Director name"
+        />
       </label>
 
       <label>
-        Year:
+        Year
         <input
           type="number"
           value={year}
           onChange={(e) => setYear(e.target.value)}
+          placeholder="Year"
         />
       </label>
 

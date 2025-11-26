@@ -18,7 +18,7 @@ function App() {
     document.documentElement.setAttribute("data-theme", theme);
   }, [theme]);
 
-  // GET movies
+  // GET movies on load
   useEffect(() => {
     fetch("http://localhost:3000/movies")
       .then((res) => res.json())
@@ -32,10 +32,11 @@ function App() {
       });
   }, []);
 
-  // Toggle watched
+  // Toggle watched / not watched
   function handleToggleWatch(movie) {
     const updatedMovie = { ...movie, watched: !movie.watched };
 
+    // optimistic UI
     setMovies((prev) =>
       prev.map((m) => (m.id === movie.id ? updatedMovie : m))
     );
@@ -47,7 +48,7 @@ function App() {
     }).catch((err) => console.error("Error updating movie:", err));
   }
 
-  // Add movie
+  // Add new movie
   function handleAddMovie(newMovie) {
     if (
       !newMovie.title.trim() ||
@@ -61,6 +62,7 @@ function App() {
     const tempId = Date.now();
     const optimisticMovie = { ...newMovie, id: tempId };
 
+    // optimistic UI
     setMovies((prev) => [...prev, optimisticMovie]);
 
     fetch("http://localhost:3000/movies", {
