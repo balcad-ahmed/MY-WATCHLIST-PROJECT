@@ -26,15 +26,19 @@
 }
 
 /* FULL PAGE */
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   height: 100%;
   width: 100%;
   overflow-x: hidden;
+  background: var(--bg);        /* 👈 make page background dark/light */
+  color: var(--text-main);
 }
 
-#root, .App {
+#root,
+.App {
   min-height: 100vh;
   background: var(--bg);
   color: var(--text-main);
@@ -211,9 +215,10 @@ main {
   font-weight: 600;
 }
 
-.watched     { 
+.watched { 
   color: var(--success); 
 }   
+
 .not-watched { 
   color: var(--danger); 
 }
