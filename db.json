@@ -4,7 +4,7 @@
       "id": "1",
       "title": "Inception",
       "director": "Christopher Nolan",
-      "year": 2010,
+      "year": 2011,
       "watched": false
     },
     {
@@ -82,6 +82,20 @@
       "title": "Avengers Infinity War",
       "director": "Anthony Russo",
       "year": 2018,
+      "watched": false
+    },
+    {
+      "id": 1764261182133,
+      "title": "The Lost World Jurassic Prk",
+      "director": "Stephen Spielberg",
+      "year": 1993,
+      "watched": false
+    },
+    {
+      "id": 1764264866313,
+      "title": "I AM SAM",
+      "director": "Jessie Nelson",
+      "year": 2001,
       "watched": false
     }
   ]

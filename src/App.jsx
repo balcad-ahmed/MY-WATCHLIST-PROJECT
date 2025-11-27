@@ -11,14 +11,12 @@ import "./App.css";
 function App() {
   const [movies, setMovies] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [theme, setTheme] = useState("dark"); // "dark" | "light"
+  const [theme, setTheme] = useState("dark");
 
-  // Attach theme to <html data-theme="...">
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
   }, [theme]);
 
-  // GET movies on load
   useEffect(() => {
     fetch("http://localhost:3000/movies")
       .then((res) => res.json())
@@ -32,11 +30,9 @@ function App() {
       });
   }, []);
 
-  // Toggle watched / not watched
   function handleToggleWatch(movie) {
     const updatedMovie = { ...movie, watched: !movie.watched };
 
-    // optimistic UI
     setMovies((prev) =>
       prev.map((m) => (m.id === movie.id ? updatedMovie : m))
     );
@@ -48,7 +44,6 @@ function App() {
     }).catch((err) => console.error("Error updating movie:", err));
   }
 
-  // Add new movie
   function handleAddMovie(newMovie) {
     if (
       !newMovie.title.trim() ||
@@ -62,7 +57,6 @@ function App() {
     const tempId = Date.now();
     const optimisticMovie = { ...newMovie, id: tempId };
 
-    // optimistic UI
     setMovies((prev) => [...prev, optimisticMovie]);
 
     fetch("http://localhost:3000/movies", {
@@ -79,7 +73,21 @@ function App() {
       .catch((err) => console.error("Error adding movie:", err));
   }
 
-  // Toggle theme
+  // edit handler
+  function handleUpdateMovie(id, updates) {
+    setMovies((prev) =>
+      prev.map((movie) =>
+        movie.id === id ? { ...movie, ...updates } : movie
+      )
+    );
+
+    fetch(`http://localhost:3000/movies/${id}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(updates),
+    }).catch((err) => console.error("Error updating movie:", err));
+  }
+
   function handleToggleTheme() {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   }
@@ -97,10 +105,14 @@ function App() {
                 movies={movies}
                 loading={loading}
                 onToggleWatch={handleToggleWatch}
+                onUpdateMovie={handleUpdateMovie}
               />
             }
           />
-          <Route path="/add" element={<AddMovie onAddMovie={handleAddMovie} />} />
+          <Route
+            path="/add"
+            element={<AddMovie onAddMovie={handleAddMovie} />}
+          />
           <Route path="/about" element={<About />} />
         </Routes>
       </main>

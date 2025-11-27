@@ -1,7 +1,7 @@
 import { useState } from "react";
 import MovieList from "../components/MovieList.jsx";
 
-function Home({ movies, loading, onToggleWatch }) {
+function Home({ movies, loading, onToggleWatch, onUpdateMovie }) {
   const [search, setSearch] = useState("");
 
   const filteredMovies = movies.filter((movie) =>
@@ -23,7 +23,11 @@ function Home({ movies, loading, onToggleWatch }) {
       {loading ? (
         <p>Loading...</p>
       ) : (
-        <MovieList movies={filteredMovies} onToggleWatch={onToggleWatch} />
+        <MovieList
+          movies={filteredMovies}
+          onToggleWatch={onToggleWatch}
+          onUpdateMovie={onUpdateMovie}
+        />
       )}
     </div>
   );
